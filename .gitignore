@@ -1,0 +1,18 @@
+# Dataset downloaded separately from Kaggle
+train.csv
+test.csv
+*.csv
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+.vscode/
