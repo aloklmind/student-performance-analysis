@@ -26,6 +26,9 @@ Python, pandas, NumPy, Matplotlib, SciPy, statsmodels (Wilson confidence interva
 
 ```text
 student-performance-analysis/
+│
+├── assets/
+│   └── student_performance_banner.png
 ├── student_performance_analysis.ipynb
 ├── README.md
 ├── requirements.txt
