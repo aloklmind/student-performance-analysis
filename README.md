@@ -4,8 +4,6 @@
 
 An exploratory data science project investigating relationships between student habits and exam performance using a synthetic student-level dataset.
 
-An exploratory data science project investigating relationships between student habits and exam performance using a synthetic student-level dataset.
-
 ## Research question
 
 Which student habits and characteristics are associated with higher exam scores, and by how much?
