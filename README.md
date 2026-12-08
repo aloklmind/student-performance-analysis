@@ -1,5 +1,9 @@
 # Student Performance: Statistical Analysis and Linear Regression
 
+![Student Performance Banner](assets/student_performance_banner.png)
+
+An exploratory data science project investigating relationships between student habits and exam performance using a synthetic student-level dataset.
+
 An exploratory data science project investigating relationships between student habits and exam performance using a synthetic student-level dataset.
 
 ## Research question
